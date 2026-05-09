@@ -1,0 +1,435 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fmodern Consolas;}{\f1\fmodern\fcharset0 Consolas;}{\f2\fnil\fcharset129 Courier New;}}
+{\colortbl ;\red20\green20\blue20;\red142\green142\blue142;\red16\green158\blue98;\red148\green146\blue12;\red170\green51\blue170;\red170\green64\blue64;\red56\green136\blue159;\red94\green147\blue162;\red170\green85\blue85;}
+\viewkind4\uc1\pard\f0\fs20 Authenticating with public key "Imported-Openssh-Key"\cf1\highlight2 
+\par \cf0\highlight0     \u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?                 \cf3\f1\bullet  MobaXterm Personal Edition v26.3 \bullet\cf0\f0                  \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?               \cf4 (SSH client, X server and network tools)\cf0                \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?                                                                      \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474? \u11166? SSH session to \cf5 hadoop@ec2-3-235-174-187.compute-1.amazonaws.com\cf0                                                                                \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?\f1    \bullet  Direct SSH      :  \cf3\f0\u10003?\cf0                                              \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?\f1    \bullet  SSH compression :  \cf3\f0\u10003?\cf0                                              \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?\f1    \bullet  SSH-browser     :  \cf3\f0\u10003?\cf0                                              \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?\f1    \bullet  X11-forwarding  :  \cf6\f0\u10007?\cf0   (disabled or not supported by server)      \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474?                                                                      \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9474? \u11166? For more info, ctrl+click on \cf7\ul help\cf0\ulnone  or visit our \cf7\ul website\cf0\ulnone .            \u9474?\cf1\highlight2 
+\par \cf0\highlight0     \u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\cf1\highlight2 
+\par 
+\par \cf0\highlight0 Last login: Sat May  9 06:49:08 2026\cf1\highlight2 
+\par 
+\par \cf0\highlight0        __|  __|_  )\cf1\highlight2 
+\par \cf0\highlight0        _|  (     /   Amazon Linux AMI\cf1\highlight2 
+\par \cf0\highlight0       ___|\\___|___|\cf1\highlight2 
+\par 
+\par \cf0\highlight0 https://aws.amazon.com/amazon-linux-ami/2018.03-release-notes/\cf1\highlight2 
+\par \cf0\highlight0 54 package(s) needed for security, out of 80 available\cf1\highlight2 
+\par \cf0\highlight0 Run "sudo yum update" to apply all updates.\cf1\highlight2 
+\par 
+\par \cf0\highlight0 EEEEEEEEEEEEEEEEEEEE MMMMMMMM           MMMMMMMM RRRRRRRRRRRRRRR\cf1\highlight2 
+\par \cf0\highlight0 E::::::::::::::::::E M:::::::M         M:::::::M R::::::::::::::R\cf1\highlight2 
+\par \cf0\highlight0 EE:::::EEEEEEEEE:::E M::::::::M       M::::::::M R:::::RRRRRR:::::R\cf1\highlight2 
+\par \cf0\highlight0   E::::E       EEEEE M:::::::::M     M:::::::::M RR::::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0   E::::E             M::::::M:::M   M:::M::::::M   R:::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0   E:::::EEEEEEEEEE   M:::::M M:::M M:::M M:::::M   R:::RRRRRR:::::R\cf1\highlight2 
+\par \cf0\highlight0   E::::::::::::::E   M:::::M  M:::M:::M  M:::::M   R:::::::::::RR\cf1\highlight2 
+\par \cf0\highlight0   E:::::EEEEEEEEEE   M:::::M   M:::::M   M:::::M   R:::RRRRRR::::R\cf1\highlight2 
+\par \cf0\highlight0   E::::E             M:::::M    M:::M    M:::::M   R:::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0   E::::E       EEEEE M:::::M     MMM     M:::::M   R:::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0 EE:::::EEEEEEEE::::E M:::::M             M:::::M   R:::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0 E::::::::::::::::::E M:::::M             M:::::M RR::::R      R::::R\cf1\highlight2 
+\par \cf0\highlight0 EEEEEEEEEEEEEEEEEEEE MMMMMMM             MMMMMMM RRRRRRR      RRRRRR\cf1\highlight2 
+\par 
+\par \cf0\highlight0 [hadoop@ip-172-31-76-195 ~]$ hive\cf1\highlight2 
+\par 
+\par \cf0\highlight0 Logging initialized using configuration in file:/etc/hive/conf.dist/hive-log4j2.properties Async: false\cf1\highlight2 
+\par \cf0\highlight0 hive> CREATE EXTERNAL TABLE crimes_raw (\cf1\highlight2 
+\par \cf0\highlight0     >     id BIGINT,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     date STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     block STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     beat INT,\cf1\highlight2 
+\par \cf0\highlight0     >     district STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     ward INT,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area INT,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     year INT,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     location STRING\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > ROW FORMAT DELIMITED\cf1\highlight2 
+\par \cf0\highlight0     > FIELDS TERMINATED BY ','\cf1\highlight2 
+\par \cf0\highlight0     > STORED AS TEXTFILE\cf1\highlight2 
+\par \cf0\highlight0     > LOCATION '/user/hadoop/question_01/'\cf1\highlight2 
+\par \cf0\highlight0     > TBLPROPERTIES ("skip.header.line.count"="1");\cf1\highlight2 
+\par \cf0\highlight0 NoViableAltException(80@[])\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.columnNameTypeOrPKOrFK(HiveParser.java:33341)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.columnNameTypeOrPKOrFKList(HiveParser.java:29513)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.createTableStatement(HiveParser.java:6175)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.ddlStatement(HiveParser.java:3808)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.execStatement(HiveParser.java:2382)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.HiveParser.statement(HiveParser.java:1333)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.ParseDriver.parse(ParseDriver.java:208)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.ParseUtils.parse(ParseUtils.java:77)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.parse.ParseUtils.parse(ParseUtils.java:70)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.Driver.compile(Driver.java:468)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.Driver.compileInternal(Driver.java:1317)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.Driver.runInternal(Driver.java:1457)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.Driver.run(Driver.java:1237)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.ql.Driver.run(Driver.java:1227)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.processLocalCmd(CliDriver.java:233)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.processCmd(CliDriver.java:184)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.processLine(CliDriver.java:403)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.executeDriver(CliDriver.java:821)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.run(CliDriver.java:759)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.hive.cli.CliDriver.main(CliDriver.java:686)\cf1\highlight2 
+\par \cf0\highlight0         at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\cf1\highlight2 
+\par \cf0\highlight0         at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\cf1\highlight2 
+\par \cf0\highlight0         at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\cf1\highlight2 
+\par \cf0\highlight0         at java.lang.reflect.Method.invoke(Method.java:498)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.util.RunJar.run(RunJar.java:239)\cf1\highlight2 
+\par \cf0\highlight0         at org.apache.hadoop.util.RunJar.main(RunJar.java:153)\cf1\highlight2 
+\par \cf0\highlight0 FAILED: ParseException line 4:4 cannot recognize input near 'date' 'STRING' ',' in column name or primary key or foreign key\cf1\highlight2 
+\par \cf0\highlight0 hive> CREATE EXTERNAL TABLE crimes_raw (\cf1\highlight2 
+\par \cf0\highlight0     >     id BIGINT,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     `date` STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     block STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     beat INT,\cf1\highlight2 
+\par \cf0\highlight0     >     district STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     ward INT,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area INT,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     year INT,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     location STRING\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > ROW FORMAT DELIMITED\cf1\highlight2 
+\par \cf0\highlight0     > FIELDS TERMINATED BY ','\cf1\highlight2 
+\par \cf0\highlight0     > STORED AS TEXTFILE\cf1\highlight2 
+\par \cf0\highlight0     > LOCATION '/user/hadoop/question_01/'\cf1\highlight2 
+\par \cf0\highlight0     > TBLPROPERTIES ("skip.header.line.count"="1");\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 1.213 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> drop table crimes_raw;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 3.281 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> create database crime;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.189 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> use crime;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.033 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> CREATE EXTERNAL TABLE crimes_raw (\cf1\highlight2 
+\par \cf0\highlight0     >     id BIGINT,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     `date` STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     block STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     beat INT,\cf1\highlight2 
+\par \cf0\highlight0     >     district STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     ward INT,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area INT,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     year INT,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     location STRING\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > ROW FORMAT DELIMITED\cf1\highlight2 
+\par \cf0\highlight0     > FIELDS TERMINATED BY ','\cf1\highlight2 
+\par \cf0\highlight0     > STORED AS TEXTFILE\cf1\highlight2 
+\par \cf0\highlight0     > LOCATION '/user/hadoop/question_01/'\cf1\highlight2 
+\par \cf0\highlight0     > TBLPROPERTIES ("skip.header.line.count"="1");\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.093 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> show tables;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 crimes_raw\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.114 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> select * from crimes_raw limit 1;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 NULL    "JG202134"      "12/31/2022 11:55:00 PM"        "055XX W ADAMS ST"      "1477"  "WEAPONS VIOLATION"     "RECKLESS FIREARM DISCHARGE"    "RESIDENCE - YARD (FRONT / BACK)"    NULL    NULL    NULL    "015"   NULL    NULL    "15"    NULL    NULL    NULL    "2023 Nov 15 03:41:31 PM"       NULLNULL     "POINT (-87.762731975 41.878373984)"\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 2.395 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> CREATE TABLE crimes_partitioned (\cf1\highlight2 
+\par \cf0\highlight0     >     id BIGINT,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     `date` STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     block STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic BOOLEAN,\cf1\highlight2 
+\par \cf0\highlight0     >     beat INT,\cf1\highlight2 
+\par \cf0\highlight0     >     district STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     ward INT,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area INT,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate INT,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude DOUBLE,\cf1\highlight2 
+\par \cf0\highlight0     >     location STRING\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > PARTITIONED BY (crime_year INT)\cf1\highlight2 
+\par \cf0\highlight0     > CLUSTERED BY (district) INTO 4 BUCKETS\cf1\highlight2 
+\par \cf0\highlight0     > ROW FORMAT DELIMITED\cf1\highlight2 
+\par \cf0\highlight0     > FIELDS TERMINATED BY ','\cf1\highlight2 
+\par \cf0\highlight0     > STORED AS ORC;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.145 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SET hive.exec.dynamic.partition = true;\cf1\highlight2 
+\par \cf0\highlight0 hive> SET hive.exec.dynamic.partition.mode = nonstrict;\cf1\highlight2 
+\par \cf0\highlight0 hive> INSERT INTO TABLE crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > PARTITION (crime_year)\cf1\highlight2 
+\par \cf0\highlight0     > SELECT\cf1\highlight2 
+\par \cf0\highlight0     >     id,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number,\cf1\highlight2 
+\par \cf0\highlight0     >     `date`,\cf1\highlight2 
+\par \cf0\highlight0     >     block,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type,\cf1\highlight2 
+\par \cf0\highlight0     >     description,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic,\cf1\highlight2 
+\par \cf0\highlight0     >     beat,\cf1\highlight2 
+\par \cf0\highlight0     >     district,\cf1\highlight2 
+\par \cf0\highlight0     >     ward,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude,\cf1\highlight2 
+\par \cf0\highlight0     >     location,\cf1\highlight2 
+\par \cf0\highlight0     >     year AS crime_year\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_raw;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509071001_fd4df2d8-c603-4dcd-8d0b-f24f5365239e\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Tez session was closed. Reopening...\cf1\highlight2 
+\par \cf0\highlight0 Session re-established.\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0002)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 02/02  [==========================>>] 100%  ELAPSED TIME: 21.61 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Loading data to table crime.crimes_partitioned partition (crime_year=null)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 Loaded : 1/1 partitions.\cf1\highlight2 
+\par \cf0\highlight0          Time taken to load dynamic partitions: 0.613 seconds\cf1\highlight2 
+\par \cf0\highlight0          Time taken for adding to write entity : 0.002 seconds\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 34.207 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT COUNT(*) AS total_crimes\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 240065\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 3.071 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT primary_type,\cf1\highlight2 
+\par \cf0\highlight0     >        COUNT(*) AS crime_count\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > GROUP BY primary_type\cf1\highlight2 
+\par \cf0\highlight0     > ORDER BY crime_count DESC\cf1\highlight2 
+\par \cf0\highlight0     > LIMIT 5;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509071748_1874d17d-e74a-4fe2-91b1-ef55b1ecb886\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Tez session was closed. Reopening...\cf1\highlight2 
+\par \cf0\highlight0 Session re-established.\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0003)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      2          2        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 3 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 03/03  [==========================>>] 100%  ELAPSED TIME: 8.26 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 "THEFT" 54900\cf1\highlight2 
+\par \cf0\highlight0 "BATTERY"       40970\cf1\highlight2 
+\par \cf0\highlight0 "CRIMINAL DAMAGE"       27250\cf1\highlight2 
+\par \cf0\highlight0 "MOTOR VEHICLE THEFT"   21473\cf1\highlight2 
+\par \cf0\highlight0 "ASSAULT"       20815\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 17.025 seconds, Fetched: 5 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT crime_year,\cf1\highlight2 
+\par \cf0\highlight0     >        COUNT(*) AS total_crimes\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > GROUP BY crime_year\cf1\highlight2 
+\par \cf0\highlight0     > ORDER BY crime_year ASC;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509071829_02bbd458-6060-4a5d-b17d-f0a6122d1f17\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0003)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      2          2        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 3 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 03/03  [==========================>>] 100%  ELAPSED TIME: 7.05 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 NULL    240065\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 7.77 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT primary_type,\cf1\highlight2 
+\par \cf0\highlight0     >        COUNT(*) AS arrest_count\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > WHERE arrest = TRUE\cf1\highlight2 
+\par \cf0\highlight0     > GROUP BY primary_type\cf1\highlight2 
+\par \cf0\highlight0     > HAVING COUNT(*) > 500\cf1\highlight2 
+\par \cf0\highlight0     > ORDER BY arrest_count DESC;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509071856_48cc1c92-acc2-46da-b251-3b0f9460697b\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0003)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 3 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 03/03  [==========================>>] 100%  ELAPSED TIME: 7.56 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 8.334 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT *\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > WHERE crime_year = 2020;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.556 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT district,\cf1\highlight2 
+\par \cf0\highlight0     >        COUNT(*) AS domestic_crime_count\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_partitioned\cf1\highlight2 
+\par \cf0\highlight0     > WHERE domestic = TRUE\cf1\highlight2 
+\par \cf0\highlight0     > GROUP BY district\cf1\highlight2 
+\par \cf0\highlight0     > ORDER BY domestic_crime_count DESC\cf1\highlight2 
+\par \cf0\highlight0     > LIMIT 3;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509072019_c3deaa2b-5bc3-4b1d-9d01-a1f87712237e\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0003)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 3 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 03/03  [==========================>>] 100%  ELAPSED TIME: 6.70 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 7.391 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SHOW PARTITIONS crimes_partitioned;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 crime_year=__HIVE_DEFAULT_PARTITION__\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.077 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> DROP TABLE crimes_partitioned;\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.148 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> DROP TABLE crimes_raw;CREATE EXTERNAL TABLE crimes_raw (\cf1\highlight2 
+\par \cf0\highlight0     >     id STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     case_number STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     `date` STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     block STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     iucr STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     primary_type STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location_description STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     arrest STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     domestic STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     beat STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     district STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     ward STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     community_area STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     fbi_code STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     x_coordinate STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     y_coordinate STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     year STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     updated_on STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     latitude STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     longitude STRING,\cf1\highlight2 
+\par \cf0\highlight0     >     location STRING\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > ROW FORMAT SERDE 'org.apache.hadoop.hive.serde2.OpenCSVSerde'\cf1\highlight2 
+\par \cf0\highlight0     > WITH SERDEPROPERTIES (\cf1\highlight2 
+\par \cf0\highlight0     >     "separatorChar" = ",",\cf1\highlight2 
+\par \cf0\highlight0     >     "quoteChar"     = "\\""\cf1\highlight2 
+\par \cf0\highlight0     > )\cf1\highlight2 
+\par \cf0\highlight0     > STORED AS TEXTFILE\cf1\highlight2 
+\par \cf0\highlight0     > LOCATION '/user/hadoop/question_01/'\cf1\highlight2 
+\par \cf0\highlight0     > TBLPROPERTIES ("skip.header.line.count"="1");\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.087 seconds\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 0.075 seconds\cf1\highlight2 
+\par \cf0\highlight0 hive> SELECT year, COUNT(*)\cf1\highlight2 
+\par \cf0\highlight0     > FROM crimes_raw\cf1\highlight2 
+\par \cf0\highlight0     > GROUP BY year\cf1\highlight2 
+\par \cf0\highlight0     > ORDER BY year;\cf1\highlight2 
+\par \cf0\highlight0 Query ID = hadoop_20260509072248_bd42e8fe-7d46-477a-bb34-6ed8b4cf35e8\cf1\highlight2 
+\par \cf0\highlight0 Total jobs = 1\cf1\highlight2 
+\par \cf0\highlight0 Launching Job 1 out of 1\cf1\highlight2 
+\par \cf0\highlight0 Status: Running (Executing on YARN cluster with App id application_1778308589383_0003)\cf1\highlight2 
+\par 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf8\highlight0         VERTICES      MODE        STATUS  TOTAL  COMPLETED  RUNNING  PENDING  FAILED  KILLED\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 Map 1 .......... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 2 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 Reducer 3 ...... container     SUCCEEDED      1          1        0        0       0       0\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf9\highlight0 VERTICES: 03/03  [==========================>>] 100%  ELAPSED TIME: 12.35 s\cf1\highlight2 
+\par \cf0\highlight0 ----------------------------------------------------------------------------------------------\cf1\highlight2 
+\par \cf0\highlight0 OK\cf1\highlight2 
+\par \cf0\highlight0 2022    240065\cf1\highlight2 
+\par \cf0\highlight0 Time taken: 12.954 seconds, Fetched: 1 row(s)\cf1\highlight2 
+\par \cf0\highlight0 hive> [hadoop@ip-172-31-76-195 ~]$\cf1\highlight2 
+\par \cf0\highlight0 [hadoop@ip-172-31-76-195 ~]$\cf1\highlight2 
+\par \pard\cf0\highlight0\f2\fs16 
+\par }
+ 
